@@ -1,0 +1,39 @@
+nav {
+  display: flex;
+  align-items: center;
+  height: 70px;
+  background: linear-gradient(pink, rgb(234, 114, 134));
+  color: aliceblue;
+  font-size: 1.5rem;
+  padding: 0 30px;
+  justify-content: space-between;
+}
+
+.homepage-link {
+  text-decoration: none;
+  color: aliceblue;
+  font-size: 1.5rem;
+}
+
+.navlinks {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+  height: 100%;
+  border: 1px solid red;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  list-style: none;
+  font-size: 18px;
+}
+
+button {
+  height: 60px;
+  background-color: #066989;
+  width: 80px;
+}

@@ -1,0 +1,70 @@
+.form-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2% 0;
+}
+
+form {
+  height: 500px;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.form-input-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  flex-direction: column;
+  height: 70%;
+  background: linear-gradient(to right, #debbc1, #d49ca8);
+  border-radius: 10px;
+}
+.form-input-container h1 {
+  text-decoration: underline #202a33;
+}
+
+.form-input-container input {
+  height: 50px;
+  width: 280px;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 0 10px;
+  margin-top: 10px;
+  border: none;
+  color: black;
+  background: #ece4e5;
+  color: rgb(12, 2, 2);
+}
+
+.form-input-container button {
+  background: #191919;
+  width: 120px;
+  height: 50px;
+  margin-top: 18px;
+  font-size: 1.4rem;
+  color: white;
+  font-weight: 600;
+  &:hover {
+    color: white;
+    background: #1976d2;
+  }
+}
+
+.signup-link {
+  text-decoration: none;
+  margin-top: 14px;
+  color: #0f279e;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  /* background-color:#a58c90 ; */
+  &:hover {
+    color: #556eeb;
+  }
+}

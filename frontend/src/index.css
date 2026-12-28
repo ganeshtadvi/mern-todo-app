@@ -1,0 +1,9 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body{
+  background: linear-gradient(rgb(239, 223, 225),rgb(247, 242, 243));
+}
