@@ -8,8 +8,9 @@ import dotenv from 'dotenv'
 dotenv.config()
 
 
+
 mongoose
-  .connect("mongodb+srv://ganesh:ganesh@backend-practice.enpdix7.mongodb.net/")
+  .connect(process.env.MONGO_URI)
   .then(() => {
     console.log("Mongoose connected");
   })
