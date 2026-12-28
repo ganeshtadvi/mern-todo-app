@@ -5,7 +5,7 @@ import Button from "@mui/material/Button";
 import { useContext } from "react";
 import {AppContext} from '../../App'
 import "./Login.css";
-
+import { useNavigate } from "react-router-dom";
 const LoginPage = () => {
   const [email, setMail] = useState("");
   const [password, setPassword] = useState("");
@@ -13,6 +13,7 @@ const LoginPage = () => {
 
   const {loginDetails,setLoginDetails}=useContext(AppContext)
     
+  const navigate=useNavigate()
 
   const submitCredentials = async (e) => {
     e.preventDefault();
@@ -22,6 +23,7 @@ const LoginPage = () => {
       const response = await login(credentials);
       setLoginDetails(response)
       localStorage.setItem("loggedInUser",  JSON.stringify(response));
+      navigate('/')
     } catch (err) {
       console.log("LOgin error",err);
       setTimeout(() => {
