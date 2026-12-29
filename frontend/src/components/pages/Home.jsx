@@ -6,18 +6,18 @@ const Home = () => {
   const navigate = useNavigate();
 
   const handleCreateTodoBtn = () => {
-    const isLoggedIn = localStorage.getItem(".....");
+    const isLoggedIn = localStorage.getItem("loggedInUser");
     if (!isLoggedIn) {
       navigate("/login");
-      
     }
+    navigate('/dashboard')
   };
 
   return (
     <section className="hero-section">
       <div className="main-container">
         <div className="tickmark-container">
-          <img src={tickmark} alt="" />
+          <img className="hero-img" src={tickmark} alt="" />
         </div>
         <h1>Simple task management for calm, productive days.</h1>
         <p>

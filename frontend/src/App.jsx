@@ -1,7 +1,7 @@
 import { children, useEffect, useState } from "react";
 import AppLayout from "./components/Layout/AppLayout";
 import AddTodo from "./components/UI/AddTodo";
-
+import Dashboard from "./components/pages/Dashboard";
 import "./App.css";
 import { createBrowserRouter, Route, RouterProvider } from "react-router-dom";
 import Home from "./components/pages/Home";
@@ -38,6 +38,7 @@ if(findLoggedInUser){
           path: "/",
           element: <Home />,
         },
+        
         {
           path: "/login",
           element: <LoginPage />,
@@ -48,6 +49,10 @@ if(findLoggedInUser){
         },
       ],
     },
+    {
+      path:"/dashboard",
+      element:<Dashboard/>
+    }
   ]);
 
   return (

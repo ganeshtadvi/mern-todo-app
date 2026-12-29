@@ -23,7 +23,7 @@ const LoginPage = () => {
       const response = await login(credentials);
       setLoginDetails(response)
       localStorage.setItem("loggedInUser",  JSON.stringify(response));
-      navigate('/')
+      navigate('/dashboard')
     } catch (err) {
       console.log("LOgin error",err);
       setTimeout(() => {
